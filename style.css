@@ -1,0 +1,120 @@
+* {
+  direction: rtl;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-size: 16px;
+  margin: 0px;
+  overflow-x: hidden;
+}
+
+a {
+  text-decoration: none;
+}
+.container .flex-box {
+  display: flex;
+  justify-content: center; /* وسط‌چین افقی */
+  position: relative;
+  width: 100%;
+  height: 100vh; /* کل ارتفاع صفحه */
+  flex-direction: column;
+}
+
+.container .flex-box img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* تصویر کل فضا رو پر کنه */
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: 1;
+}
+
+.container .flex-box p,
+.container .flex-box button {
+  position: relative;
+  z-index: 2;
+  top: 20%;
+  text-align: center;
+}
+p {
+  font-size: 26px;
+  color: white;
+  position: relative;
+  z-index: 2;
+font-weight: bold;
+  /* هاله‌ی فید دور حروف */
+text-shadow:
+    0 0 3px rgba(0,0,0,0.9),
+    0 0 6px rgba(0,0,0,0.7),
+    0 0 12px rgba(0,0,0,0.5),
+    0 0 18px rgba(0,0,0,0.35),
+    0 0 25px rgba(0,0,0,0.25);  transition: transform 0.4s ease, text-shadow 0.4s ease;
+}
+.container .flex-box button{
+    width: fit-content;
+    font-size: 2rem;
+    margin: 0 auto;
+    margin-top: 40px;
+    padding: 20px 50px;
+    border-radius: 20px;
+    font-weight: bold;
+    color: white;
+    background-color: rgb(255, 26, 18);
+    box-shadow:
+    0 0 3px rgba(0,0,0,0.9),
+    0 0 6px rgba(0,0,0,0.7),
+    0 0 12px rgba(0,0,0,0.5),
+    0 0 18px rgba(0,0,0,0.35),
+    0 0 25px rgba(0,0,0,0.25);  transition: transform 0.4s ease, text-shadow 0.4s ease;
+    border: none;
+}
+.hidden {
+  display: none;
+}
+
+#popup {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.6);
+  justify-content: center;
+  align-items: center;
+  z-index: 999;
+  display: none; /* مهم */
+}
+
+#popup.show {
+  display: flex; /* فقط وقتی لازم شد */
+}
+
+.popup-box {
+  background: rgb(255, 26, 18);
+  padding: 30px 40px;
+  border-radius: 12px;
+  text-align: center;
+  position: relative;
+}
+
+#closePopup {
+  position: absolute;
+  top: 5px;
+  right: 10px;
+  font-size: 28px;
+  cursor: pointer;
+}
+
+#confetti {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 998;
+}
+
+.text-inner {
+  display: inline-block;
+  transform-origin: center center;
+}

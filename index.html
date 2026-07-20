@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Monopoly</title>
+    <link rel="icon" type="image/png" href="img/pic1.jfif">
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="../../bootstrap/css/bootstrap.min.css">
+</head>
+<body>
+<div class="container">
+  <div class="flex-box">
+    <img src="img/pic3.png" alt="mainpic">
+<p id="text"><span class="text-inner">! CLICK DOWN</span></p>
+    <button class="button" id="counterBtn">Start</button>
+  </div>
+</div>
+
+<!-- پاپ‌آپ -->
+<div id="popup" class="hidden">
+  <div class="popup-box">
+    <span id="closePopup">×</span>
+    <p>GAME OVER</p>
+  </div>
+</div>
+
+<!-- کاغذ رنگی -->
+<div id="confetti"></div>
+<audio id="popupSound" src="aud/aud1.mp3"></audio>
+
+    <!-- %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%5 -->
+     <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+    <script src="java.js"></script>
+    <script src="../../bootstrap/js/bootstrap.min.js"></script>
+</body>
+</html>
